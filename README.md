@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/MonkeTGG/MonkeTGG/refs/heads/main/big%20intro%20thing.png" width="50%">
+<img src="https://raw.githubusercontent.com/MonkeTGG/MonkeTGG/refs/heads/main/big%20intro%20thing.png" width="300px">
 <details>
-  <summary><img src="https://files.catbox.moe/vznbda.png" width="300px" align="left"></summary>
+  <summary><img src="https://files.catbox.moe/vznbda.png" width="250px" align="left"></summary>
   <br><br>
   I'm Norstorian.<br>
   My code is worse than userspace dbus but that doesn't matter.<br>
